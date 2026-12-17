@@ -495,7 +495,7 @@ class DanfeRtc extends Danfe
         $cols = $this->colunasItem($this->larguraUtil(1));
         $wDesc = max(10, $cols[0] - 1);
         $aFont = ['font' => $this->fontePadrao, 'size' => 6, 'style' => ''];
-        $lh = 3.3;
+        $lh = 2.5;
         $prod = $det->getElementsByTagName('prod')->item(0);
         $nome = $prod ? $this->getTagValue($prod, 'xProd') : '';
         $codigo = $prod ? $this->getTagValue($prod, 'cProd') : '';
